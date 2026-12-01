@@ -8,8 +8,8 @@ application:
       backend: http://rsshub:1200/
 services:
   rsshub:
-    # upstream: docker.io/diygod/rsshub:2026-11-29
-    image: docker.1ms.run/diygod/rsshub:2026-11-29
+    # upstream: docker.io/diygod/rsshub:2026-12-01
+    image: docker.1ms.run/diygod/rsshub:2026-12-01
     environment:
       - NODE_ENV=production
       - CACHE_TYPE=redis
